@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>เว็บไซต์เพื่อการศึกษา</title>
+  <style>
+    /* ------------------- CSS STYLES ------------------- */
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+    body {
+      font-family: 'Sarabun', sans-serif, Arial;
+      line-height: 1.6;
+      background-color: #f4f6f9;
+      color: #333;
+    }
+    /* 1. Header Style */
+    header {
+      background-color: #1e3c72;
+      color: #ffffff;
+      padding: 1rem 2rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    }
+    header h1 {
+      font-size: 1.5rem;
+    }
+    nav a {
+      color: #ffffff;
+      text-decoration: none;
+      margin-left: 1.5rem;
+      font-weight: 500;
+      transition: color 0.3s;
+    }
+    nav a:hover {
+      color: #f1c40f;
+    }
+
+    /* Container Layout */
+    .container {
+      max-width: 900px;
+      margin: 2rem auto;
+      background: #ffffff;
+      padding: 2rem;
+      border-radius: 8px;
+      box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+    }
+
+    /* 2. Content Style */
+    .content h2 {
+      color: #1e3c72;
+      margin-bottom: 1rem;
+    }
+    .gallery {
+      display: flex;
+      gap: 15px;
+      margin: 1.5rem 0;
+    }
+    .gallery img {
+      width: 33.33%;
+      height: 180px;
+      object-fit: cover;
+      border-radius: 6px;
+    }
+    .content p {
+      margin-bottom: 1rem;
+      text-indent: 2rem;
+    }
+    .content ul {
+      margin: 1rem 0 1.5rem 2.5rem;
+    }
+
+    /* 3. Comment Section Style */
+    .comment-section {
+      margin-top: 3rem;
+      border-top: 2px solid #eef2f5;
+      padding-top: 1.5rem;
+    }
+    .form-group {
+      margin-bottom: 1rem;
+    }
+    .form-group label {
+      display: block;
+      margin-bottom: 0.5rem;
+      font-weight: bold;
+    }
+    .form-group input, 
+    .form-group textarea {
+      width: 100%;
+      padding: 0.8rem;
+      border: 1px solid #ccc;
+      border-radius: 4px;
+      font-size: 1rem;
+    }
+    button {
+      background-color: #27ae60;
+      color: white;
+      border: none;
+      padding: 0.8rem 1.5rem;
+      border-radius: 4px;
+      cursor: pointer;
+      font-size: 1rem;
+      font-weight: bold;
+      transition: background 0.3s;
+    }
+    button:hover {
+      background-color: #219150;
+    }
+    
+    /* สไตล์การแสดงความคิดเห็น */
+    .comment-card {
+      background-color: #f8f9fa;
+      border-left: 4px solid #27ae60;
+      padding: 1rem;
+      margin-top: 1rem;
+      border-radius: 0 4px 4px 0;
+      animation: fadeIn 0.3s ease-in-out;
+    }
+    .comment-card .comment-author {
+      font-weight: bold;
+      color: #1e3c72;
+      margin-bottom: 0.3rem;
+    }
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(-10px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    /* 4. Footer Style */
+    footer {
+      background-color: #1e3c72;
+      color: #ffffff;
+      text-align: center;
+      padding: 1.5rem;
+      margin-top: 3rem;
+    }
+    footer p {
+      margin: 0.2rem 0;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- 1. ส่วนหัวเว็บไซต์ (Header) -->
+  <header>
+    <h1>Nature Escape</h1>
+    <nav>
+      <a href="#">หน้าแรก</a>
+      <a href="#">บทความ</a>
+      <a href="#">เกี่ยวกับเรา</a>
+    </nav>
+  </header>
+
+  <div class="container">
+    <!-- 2. ส่วนเนื้อหา (Content) -->
+    <main class="content">
+      <h2>ความสำคัญของการพักผ่อนท่ามกลางธรรมชาติ</h2>
+      
+      <!-- รูปภาพอย่างน้อย 3 รูป -->
+      <div class="gallery">
+        <img src="https://picsum.photos/id/1015/400/300" alt="รูปธรรมชาติ 1">
+        <img src="https://picsum.photos/id/1018/400/300" alt="รูปธรรมชาติ 2">
+        <img src="https://picsum.photos/id/1025/400/300" alt="รูปธรรมชาติ 3">
+      </div>
+
+      <!-- ข้อมูล 3 ย่อหน้า -->
+      <p>
+        การท่องเที่ยวและใช้เวลาท่ามกลางธรรมชาตินั้นเป็นวิธีฟื้นฟูร่างกายและจิตใจที่ได้รับความนิยมมาอย่างยาวนาน 
+        ชีวิตในเมืองใหญ่มักเต็มไปด้วยความเร่งรีบ ความเครียด และมลภาวะ การออกไปสัมผัสพื้นที่สีเขียวจึงช่วยให้เราได้หยุดพักและรีเซ็ตระบบประสาทให้กลับมาสมดุลอีกครั้ง
+      </p>
+      <p>
+        ผลการวิจัยหลายแห่งระบุตรงกันว่า การใช้เวลาในป่าหรือสวนสาธารณะเพียงวันละ 20 นาที สามารถลดระดับฮอร์โมนคอร์ติซอล ซึ่งเป็นฮอร์โมนแห่งความเครียดได้อย่างมีนัยสำคัญ 
+        นอกจากนี้ เสียงของธรรมชาติ เช่น เสียงคลื่นทะเล หรือเสียงลมพัดผ่านต้นไม้ ยังช่วยกระตุ้นคลื่นสมองให้อยู่ในสภาวะผ่อนคลาย
+      </p>
+      <p>
+        ดังนั้น การหาเวลาว่างเพื่อออกไปทำกิจกรรมกลางแจ้ง ไม่ว่าจะเป็นการเดินป่า ตั้งแคมป์ หรือเพียงแค่เดินเล่นในสวนใกล้บ้าน 
+        จึงนับเป็นการลงทุนด้านสุขภาพที่คุ้มค่า และช่วยเพิ่มพลังบวกให้กับชีวิตในการกลับมาลุยงานได้อย่างมีประสิทธิภาพ
+      </p>
+
+      <!-- รายการแบบ Bullet 1 รายการ -->
+      <h3>ข้อดีของการท่องเที่ยวธรรมชาติ:</h3>
+      <ul>
+        <li>ช่วยลดความเครียดและความวิตกกังวล</li>
+        <li>เสริมสร้างภูมิต้านทานและกระตุ้นการรับวิตามินดี</li>
+        <li>ช่วยเพิ่มสมาธิและความคิดสร้างสรรค์</li>
+      </ul>
+    </main>
+
+    <!-- 3. ระบบแสดงความคิดเห็น (Comment Section) -->
+    <section class="comment-section">
+      <h3>แสดงความคิดเห็น</h3>
+      <form id="commentForm">
+        <div class="form-group">
+          <label for="authorName">ชื่อของคุณ:</label>
+          <input type="text" id="authorName" placeholder="กรอกชื่อของคุณ" required>
+        </div>
+        <div class="form-group">
+          <label for="commentText">ข้อความความคิดเห็น:</label>
+          <textarea id="commentText" rows="4" placeholder="แสดงความคิดเห็นที่นี่..." required></textarea>
+        </div>
+        <button type="submit">ส่งความคิดเห็น</button>
+      </form>
+
+      <!-- พื้นที่แสดงความคิดเห็นที่ส่งแล้ว -->
+      <div id="commentList"></div>
+    </section>
+  </div>
+
+  <!-- 4. ส่วนท้ายเว็บไซต์ (Footer) -->
+  <footer>
+    <p><strong>ผู้จัดทำ:</strong> นายสมชาย รักเรียน</p>
+    <p><strong>ชั้นเรียน:</strong> มัธยมศึกษาปีที่ 6/1</p>
+    <p><strong>ปีการศึกษา:</strong> 2569</p>
+  </footer>
+
+  <!-- สคริปต์การทำงานระบบ Comment -->
+  <script>
+    const commentForm = document.getElementById('commentForm');
+    const commentList = document.getElementById('commentList');
+
+    commentForm.addEventListener('submit', function(e) {
+      e.preventDefault(); // ป้องกันไม่ให้หน้าเว็บรีเฟรช
+
+      // รับค่าจากช่องกรอก
+      const nameInput = document.getElementById('authorName');
+      const textInput = document.getElementById('commentText');
+
+      const nameValue = nameInput.value.trim();
+      const textValue = textInput.value.trim();
+
+      if (nameValue && textValue) {
+        // สร้าง Element ความคิดเห็นใหม่
+        const newComment = document.createElement('div');
+        newComment.className = 'comment-card';
+        newComment.innerHTML = `
+          <div class="comment-author">${escapeHTML(nameValue)}</div>
+          <div class="comment-body">${escapeHTML(textValue)}</div>
+        `;
+
+        // นำความคิดเห็นใหม่ไปใส่อยู่ "บนสุด" ของรายการ (prepend)
+        commentList.prepend(newComment);
+
+        // เคลียร์ค่าในช่องกรอกข้อมูล
+        nameInput.value = '';
+        textInput.value = '';
+      }
+    });
+
+    // ฟังก์ชันป้องกันความปลอดภัย (XSS)
+    function escapeHTML(str) {
+      return str.replace(/[&<>'"]/g, 
+        tag => ({
+          '&': '&amp;',
+          '<': '&lt;',
+          '>': '&gt;',
+          "'": '&#39;',
+          '"': '&quot;'
+        }[tag] || tag)
+      );
+    }
+  </script>
+</body>
+</html>
